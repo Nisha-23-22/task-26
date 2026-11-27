@@ -53,6 +53,4 @@ npm run build
 
 Deploy the generated `dist` folder (Netlify, Vercel or GitHub Pages).
 
-## Note
 
-`node_modules` is removed before zipping. The card images are illustrations made for this project; replace the files in `src/assets/` to use your own pictures.
